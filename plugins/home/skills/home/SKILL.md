@@ -149,3 +149,5 @@ Outcome first, then remaining work and its owner. Separate **implemented**, **te
 **A lesson learned mid-run has one home.** About this project (a device limit, a bootstrap step, a port): the repo's `CLAUDE.md` under `## Home`, where every feature and worker reads it. About how Home itself should behave: tell the user in one line and leave it out of the repo; the skill changes by its own commits.
 
 Shipped work reaches Done when its merge and feature acceptance are verified. Update the issue and register once with final evidence, post the closeout as a status update on the board, rewrite the changed sections of `Home brief`, and archive the batch's sessions. Stop after the approved scope; pending ideas do not start themselves, but they are filed to Backlog before the turn ends.
+
+**Milestone & pre-release check.** When a milestone closes or the user prepares a v1/public release, run `app-complete` read-only and include a short `1..N` proposal of any missing stage-appropriate surfaces (never auto-filing tickets unasked).
